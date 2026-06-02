@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h1{
+            text-align: center;
+        }
+        table{
+            border-collapse: collapse;
+            width: 100%;
+        }
+        td{
+            border: 1px solid black;
+            margin: 0px;
+            width: 100px;
+            padding: 10px;
+
+            
+        }
+        .heading{
+            text-align: right;
+            padding: 10px;
+            
+        }
+        .button{
+            text-align: center;
+            padding: 10px;
+            
+            
+        }
+        .content{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+        }
+    </style>
+</head>
+<body>
+   
+        <form>
+            <h1><u>Student Registration Form</u></h1>
+        <table class="content">
+        
+            <tr>
+                <td class="heading"><label for="">Srudent ID</label></td>
+                <td><input type="number" name="number" required></td></td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="">first Name</label></td>
+                <td><input type="text" name="fisrtname" required></td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="">Last Name</label></td>
+                <td><input type="text" name="lastname" required></td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="">Gender</label></td>
+                <td><input type="radio" name="sex">Male
+                <input type="radio" name="sex">Male</td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="">Date of birth</label></td>
+                <td><input type="date" name="date of birth" required></td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="">Email</label></td>
+                <td><input type="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="Phone">Phone</label></td>
+                <td><input type="number" name="number" required></td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="">Address</label></td>
+                <td><textarea name="" rows="5" id="" required></textarea></td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="">Course</label></td>
+                <td><select name="" id="" required>
+                    <option value="">Select Course</option>
+                    <option value="">Marketing</option>
+                    <option value="">Computer Science</option>
+                    <option value="">Engerneer</option>
+                    <option value="">Management</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td class="heading"><label for="">Photo</label></td>
+                <td><input type="file" name="Profile" required</td>
+            </tr>
+            <tr>
+                <td class="button" colspan="2"><button>Save</button>
+                <button>Clear</button></td>
+                
+            </tr>
+    </table>
+    </form>
+   
+</body>
+</html>
